@@ -11,7 +11,7 @@ body {
   gap: 8px;
   > div {
     > img {
-      width: 100%;
+      width: clamp(100%, 100%, 766px);
       aspect-ratio: 1 / 1;
       object-fit: cover;
     }
