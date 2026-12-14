@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+}
+
+#app {
+  display: grid;
+  width: 90%;
+  margin: auto;
+  margin-top: 50px;
+  grid-template-columns: repeat(4, calc((100% - 24px) / 4));
+  gap: 8px;
+  > div {
+    > img {
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+    }
+    > div {
+      display: flex;
+      flex-direction: column;
+      justify-content: left;
+      > span {
+        font-size: 1rem;
+        margin-top: 5px;
+      }
+    }
+  }
+}
+
+@media (max-width: 959px) {
+  #app {
+    width: 95%;
+    grid-template-columns: repeat(3, calc((100% - 16px) / 3));
+  }
+}
+
+@media (max-width: 767px) {
+  #app {
+    width: 98%;
+    grid-template-columns: repeat(2, calc((100% - 8px) / 2));
+  }
+  #app > div > div > span {
+    font-size: 0.8rem;
+  }
+}
+
+@media (max-width: 319px) {
+  #app {
+    grid-template-columns: repeat(1, 100%);
+  }
+}
